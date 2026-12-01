@@ -79,7 +79,7 @@ export function ServiceTemplateClient({
 
   return (
     <main className="min-h-screen bg-[#f9fafb]">
-      <Navbar />
+      <Navbar whatsappMessage={data.headerFooterWhatsappMessage} />
 
       {/* Breadcrumb */}
       <div className="pt-28 lg:pt-36 px-4 sm:px-6 lg:px-8">
@@ -297,7 +297,7 @@ export function ServiceTemplateClient({
         <div className="max-w-3xl mx-auto">
           <h2 className="text-2xl font-bold text-[#1d283a] mb-6">Perguntas frequentes</h2>
           <div className="flex flex-col gap-3">
-            {[...data.faqs, paymentFaq].map((faq, i) => {
+            {[...data.faqs, data.paymentFaq ?? paymentFaq].map((faq, i) => {
               const isOpen = openFaq === i
               const answerId = `faq-resposta-${i}`
               return (
@@ -382,7 +382,7 @@ export function ServiceTemplateClient({
         </section>
       )}
 
-      <Footer />
+      <Footer whatsappMessage={data.headerFooterWhatsappMessage} />
     </main>
   )
 }

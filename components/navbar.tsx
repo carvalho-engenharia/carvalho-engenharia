@@ -5,7 +5,14 @@ import { Button } from "@/components/ui/button"
 import { Menu, X, Phone, Mail } from "lucide-react"
 
 
-export function Navbar() {
+const DEFAULT_WHATSAPP_URL =
+  "https://api.whatsapp.com/send?phone=5562998062169&text=Olá,+Caio!+Acessei+o+site+da+Carvalho+Engenharia+e+preciso+de+ajuda+com+a+regularização+do+meu+imóvel"
+
+// whatsappMessage: mensagem própria da página; sem ela vale a mensagem padrão do site
+export function Navbar({ whatsappMessage }: { whatsappMessage?: string } = {}) {
+  const whatsappUrl = whatsappMessage
+    ? `https://api.whatsapp.com/send?phone=5562998062169&text=${encodeURIComponent(whatsappMessage)}`
+    : DEFAULT_WHATSAPP_URL
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
@@ -102,7 +109,7 @@ export function Navbar() {
                 asChild
                 className="bg-[#066bef] text-white hover:bg-[#0559c7] font-semibold shadow-[0_4px_20px_rgba(6,107,239,0.35)] hover:shadow-[0_6px_28px_rgba(6,107,239,0.45)] transition-all duration-300"
               >
-                <a href="https://api.whatsapp.com/send?phone=5562998062169&text=Olá,+Caio!+Acessei+o+site+da+Carvalho+Engenharia+e+preciso+de+ajuda+com+a+regularização+do+meu+imóvel" target="_blank" rel="noopener noreferrer">
+                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                   Solicitar Orçamento
                 </a>
               </Button>
@@ -157,7 +164,7 @@ export function Navbar() {
                   className="bg-[#066bef] text-white hover:bg-[#0559c7] font-medium mt-2 shadow-[0_4px_20px_rgba(6,107,239,0.35)]"
                 >
                   <a
-                    href="https://api.whatsapp.com/send?phone=5562998062169&text=Olá,+Caio!+Acessei+o+site+da+Carvalho+Engenharia+e+preciso+de+ajuda+com+a+regularização+do+meu+imóvel"
+                    href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setIsMobileMenuOpen(false)}

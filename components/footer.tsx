@@ -19,7 +19,14 @@ const socialLinks = [
   { href: "mailto:contato@carvalho-engenharia.com", icon: Mail, label: "Email" },
 ]
 
-export function Footer() {
+const DEFAULT_WHATSAPP_URL =
+  "https://api.whatsapp.com/send?phone=5562998062169&text=Olá,+Caio!+Acessei+o+site+da+Carvalho+Engenharia+e+preciso+de+ajuda+com+a+regularização+do+meu+imóvel"
+
+// whatsappMessage: mensagem própria da página; sem ela vale a mensagem padrão do site
+export function Footer({ whatsappMessage }: { whatsappMessage?: string } = {}) {
+  const whatsappUrl = whatsappMessage
+    ? `https://api.whatsapp.com/send?phone=5562998062169&text=${encodeURIComponent(whatsappMessage)}`
+    : DEFAULT_WHATSAPP_URL
   return (
     <footer className="bg-[#0e1f39] border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -42,7 +49,7 @@ export function Footer() {
               Jardim Goiás — Goiânia/GO
             </p>
             <a
-              href="https://api.whatsapp.com/send?phone=5562998062169&text=Olá,+Caio!+Acessei+o+site+da+Carvalho+Engenharia+e+preciso+de+ajuda+com+a+regularização+do+meu+imóvel"
+              href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 mt-3 text-sm text-[#5b9dff] hover:text-[#5b9dff]/80 transition-colors"

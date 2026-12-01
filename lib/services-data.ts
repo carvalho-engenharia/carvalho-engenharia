@@ -46,6 +46,10 @@ export type ServiceData = {
   whatsappMessage: string
   // Preço inicial exibido no topo da página (opcional; só onde o valor é divulgado)
   priceFrom?: string
+  // Pergunta de pagamento própria da página; sem ela, vale a paymentFaq padrão
+  paymentFaq?: FAQItem
+  // Mensagem do WhatsApp do cabeçalho e do rodapé desta página; sem ela, vale a mensagem padrão do site
+  headerFooterWhatsappMessage?: string
 }
 
 // Pergunta sobre formas de pagamento, exibida no fim do FAQ de todas as páginas de serviço.
@@ -971,6 +975,79 @@ export const services: ServiceData[] = [
     whatsappMessage: "Olá! Preciso de uma vistoria técnica de imóvel em Goiânia.",
   },
   {
+    slug: "vistoria-cautelar-de-vizinhanca-goiania",
+    icon: "vistoria",
+    badge: "Vistoria Cautelar de Vizinhança",
+    metaTitle: "Vistoria Cautelar de Vizinhança em Goiânia",
+    metaDescription:
+      "Vistoria cautelar de vizinhança em Goiânia: registro dos imóveis vizinhos antes de obra, demolição ou escavação, com fotos, laudo técnico e ART.",
+    h1: "Vistoria Cautelar de Vizinhança em Goiânia",
+    subtitle:
+      "Registro técnico do estado dos imóveis vizinhos antes de obra, demolição ou escavação, com fotos, laudo e ART.",
+    intro: [
+      "A vistoria cautelar de vizinhança é o registro técnico do estado dos imóveis vizinhos antes do início de uma obra, demolição ou escavação. Ela documenta o que já existia, para que um dano anterior não seja confundido com um dano causado pelos serviços.",
+      "Atendemos somente imóveis e obras. Não fazemos vistoria cautelar de veículos.",
+    ],
+    sections: [
+      {
+        heading: "Para quem é",
+        bullets: [
+          "Quem vai construir, demolir ou reformar — proteção contra reclamações de danos que já existiam antes da obra",
+          "Vizinho de obra — prova do estado do seu imóvel antes do início dos serviços ao lado",
+        ],
+      },
+      {
+        heading: "O que você recebe",
+        bullets: [
+          "Vistoria feita por engenheiro civil especialista em patologia das construções",
+          "Registro fotográfico de trincas, fissuras, infiltrações e demais danos existentes",
+          "Laudo técnico com a descrição e a localização do que foi observado",
+          "ART (Anotação de Responsabilidade Técnica) do engenheiro responsável",
+        ],
+      },
+      {
+        heading: "Onde atendemos",
+        paragraphs: ["Goiânia, Aparecida de Goiânia e região."],
+      },
+    ],
+    steps: [
+      "Você chama no WhatsApp e informa o endereço da obra, o tipo de serviço previsto e quantos imóveis vizinhos serão vistoriados.",
+      "Agendamos a visita, de preferência antes de qualquer demolição, escavação ou fundação.",
+      "Vistoriamos os imóveis vizinhos e registramos as condições encontradas.",
+      "Entregamos o laudo técnico com fotos e ART.",
+    ],
+    faqs: [
+      {
+        question: "Quando fazer a vistoria cautelar?",
+        answer:
+          "Antes do início dos serviços, em especial antes de demolição, escavação, fundação ou cravação de estacas. Com a obra já em andamento, a vistoria registra apenas o estado naquela data e fica mais difícil separar o que é anterior do que surgiu depois.",
+      },
+      {
+        question: "O vizinho precisa autorizar?",
+        answer:
+          "Para entrar no imóvel, sim: é necessária a autorização do proprietário ou ocupante. Se ela for negada, é possível registrar o que se vê da via pública e dos limites do terreno da obra e anotar a recusa no laudo. Conforme o caso, um advogado pode avaliar as medidas jurídicas cabíveis.",
+      },
+      {
+        question: "O laudo tem validade jurídica?",
+        answer:
+          "O laudo é um documento técnico, assinado por engenheiro civil registrado no CREA e acompanhado de ART, e pode ser apresentado como prova em uma negociação ou processo. Ele não garante o resultado de uma disputa nem substitui uma perícia judicial, quando o juiz a determinar.",
+      },
+      {
+        question: "E se aparecer um dano durante a obra?",
+        answer:
+          "O laudo inicial serve de referência para comparar. Uma nova vistoria registra a situação atual e permite avaliar se o dano já existia, se evoluiu ou se é novo. A causa precisa ser analisada tecnicamente em cada caso. Ao término da obra, recomenda-se uma vistoria final para encerrar o acompanhamento com segurança.",
+      },
+    ],
+    relatedSlugs: ["vistoria-tecnica-de-imovel-goiania", "laudo-de-rachaduras-e-infiltracoes-goiania", "alvara-de-demolicao-goiania"],
+    paymentFaq: {
+      question: "Quais são as formas de pagamento?",
+      answer:
+        "São três formas, e você escolhe uma: por etapas; no boleto bancário, em até 6 vezes, conforme o valor do serviço; ou no cartão de crédito. A forma escolhida fica registrada na proposta, antes da contratação.",
+    },
+    whatsappMessage: "Olá! Preciso de uma vistoria cautelar de vizinhança em Goiânia.",
+    headerFooterWhatsappMessage: "Olá! Preciso de uma vistoria cautelar de vizinhança em Goiânia.",
+  },
+  {
     slug: "vistoria-de-entrega-de-apartamento-goiania",
     priceFrom: "R$ 500, com laudo e ART",
     icon: "vistoria",
@@ -1836,7 +1913,7 @@ export function buildServiceSchema(data: ServiceData) {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [...data.faqs, paymentFaq].map((faq) => ({
+    mainEntity: [...data.faqs, data.paymentFaq ?? paymentFaq].map((faq) => ({
       "@type": "Question",
       name: faq.question,
       acceptedAnswer: {

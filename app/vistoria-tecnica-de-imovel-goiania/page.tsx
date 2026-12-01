@@ -51,6 +51,17 @@ export default function Page() {
         />
       ))}
       <ServiceTemplate data={data}>
+        <div className="px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto">
+            <Link
+              href="/vistoria-cautelar-de-vizinhanca-goiania"
+              className="inline-flex items-center gap-2 text-[#066bef] font-semibold text-sm hover:underline"
+            >
+              Vistoria cautelar de vizinhança em Goiânia: como funciona
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
         <section className="px-4 sm:px-6 lg:px-8 py-8">
           <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <Image

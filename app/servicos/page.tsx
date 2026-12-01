@@ -89,6 +89,7 @@ const categories = [
     slugs: [
       "avaliador-de-imovel-goiania",
       "vistoria-tecnica-de-imovel-goiania",
+      "vistoria-cautelar-de-vizinhanca-goiania",
       "vistoria-de-entrega-de-apartamento-goiania",
       "consultoria-engenharia-civil-goiania",
       "laudo-de-rachaduras-e-infiltracoes-goiania",
@@ -113,14 +114,14 @@ const categories = [
 export const metadata: Metadata = {
   title: "Serviços de Engenharia e Regularização de Imóveis",
   description:
-    "Conheça os 27 serviços da Carvalho Engenharia em Goiânia: regularização de imóveis, despachante imobiliário, laudos e avaliações, projetos e ART.",
+    "Conheça os 28 serviços da Carvalho Engenharia em Goiânia: regularização de imóveis, despachante imobiliário, laudos e avaliações, projetos e ART.",
   alternates: {
     canonical: "https://www.carvalho-engenharia.com/servicos",
   },
   openGraph: {
     title: "Serviços de Engenharia e Regularização de Imóveis | Carvalho Engenharia",
     description:
-      "Conheça os 27 serviços da Carvalho Engenharia em Goiânia: regularização de imóveis, despachante imobiliário, laudos e avaliações, projetos e ART.",
+      "Conheça os 28 serviços da Carvalho Engenharia em Goiânia: regularização de imóveis, despachante imobiliário, laudos e avaliações, projetos e ART.",
     type: "website",
     url: "https://www.carvalho-engenharia.com/servicos",
   },
@@ -150,7 +151,7 @@ export default function ServicosPage() {
             Soluções completas em engenharia e regularização
           </h1>
           <p className="text-[#5a687c] max-w-2xl mx-auto text-lg">
-            27 serviços organizados em 5 áreas. Escolha a categoria que mais se aproxima da sua necessidade.
+            28 serviços organizados em 5 áreas. Escolha a categoria que mais se aproxima da sua necessidade.
           </p>
         </div>
       </section>
