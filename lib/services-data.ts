@@ -910,8 +910,98 @@ export const services: ServiceData[] = [
           "Cumprem a mesma função — atestar que o imóvel está apto para uso — mas o Habite-se é para imóveis residenciais e a Carta de Ocupação para imóveis comerciais, industriais e de serviços.",
       },
     ],
-    relatedSlugs: ["regularizacao-de-imoveis-goiania", "averbacao-de-imovel-goiania", "inss-de-obra-goiania", "alvara-de-demolicao-goiania", "carta-de-ocupacao-goiania"],
+    relatedSlugs: ["habite-se-goiania", "regularizacao-de-imoveis-goiania", "averbacao-de-imovel-goiania", "inss-de-obra-goiania", "carta-de-ocupacao-goiania"],
     whatsappMessage: "Olá! Preciso de ajuda com alvará de construção ou Habite-se em Goiânia.",
+  },
+  {
+    slug: "habite-se-goiania",
+    icon: "alvara",
+    badge: "Habite-se",
+    metaTitle: "Habite-se em Goiânia | Obra Pronta sem Habite-se",
+    metaDescription:
+      "Obra pronta sem Habite-se em Goiânia? Engenheiro civil com CREA cuida do laudo, da ART e do processo na Prefeitura até a emissão e a averbação.",
+    h1: "Habite-se em Goiânia",
+    subtitle:
+      "Obra pronta e ainda sem Habite-se? Cuidamos de tudo: vistoria técnica, laudo, ART e processo na Prefeitura até a emissão do documento, com engenheiro civil com CREA.",
+    intro: [
+      "O Habite-se é o documento da Prefeitura que atesta que a obra foi concluída e o imóvel pode ser ocupado. Sem ele, a construção não é averbada na matrícula, o banco não financia e a venda, o inventário e a partilha travam.",
+      "Muita gente só descobre que falta o Habite-se na hora de vender, financiar ou fazer o inventário. Seja uma casa recém-terminada, uma obra antiga que nunca teve o documento ou um imóvel ampliado sem projeto, avaliamos o seu caso e conduzimos o processo do começo ao fim.",
+    ],
+    steps: [
+      "Análise do caso: alvará, projeto aprovado e documentos do imóvel",
+      "Vistoria técnica no local e levantamento do que foi construído",
+      "Regularização das diferenças entre a obra e o projeto, quando houver",
+      "Laudo técnico e ART do engenheiro responsável",
+      "Protocolo na Prefeitura e acompanhamento até a emissão do Habite-se",
+      "Orientação para o INSS da obra e a averbação no Cartório de Registro de Imóveis",
+    ],
+    documents: [
+      "RG e CPF do proprietário (ou CNPJ e contrato social, se for empresa)",
+      "Matrícula atualizada do imóvel",
+      "IPTU do imóvel",
+      "Alvará de construção e projeto aprovado, se houver",
+      "Fotos da obra (ajudam na análise inicial pelo WhatsApp)",
+    ],
+    sections: [
+      {
+        heading: "Em quais situações fazemos o Habite-se",
+        bullets: [
+          "Obra nova concluída, com alvará e projeto aprovado",
+          "Casa ou prédio pronto há anos que nunca teve Habite-se",
+          "Obra construída diferente do projeto aprovado",
+          "Imóvel construído ou ampliado sem alvará (passa antes pela regularização)",
+          "Imóvel que precisa do Habite-se para vender, financiar, fazer inventário ou averbar",
+        ],
+      },
+      {
+        heading: "Construiu sem alvará? Ainda dá para tirar o Habite-se",
+        paragraphs: [
+          "Quando a obra foi feita sem alvará ou ficou diferente do projeto, o caminho começa pela regularização na Prefeitura (Alvará de Regularização ou Alvará de Aceite, conforme o caso). Na maioria das situações, desde que a construção respeite os parâmetros urbanísticos, é possível regularizar e, na sequência, emitir o Habite-se e averbar a construção.",
+          "Fazemos esse diagnóstico antes de protocolar, para evitar exigências da Prefeitura e retrabalho.",
+        ],
+      },
+      {
+        heading: "Depois do Habite-se: INSS da obra e averbação",
+        paragraphs: [
+          "Para averbar a construção na matrícula, o Cartório costuma exigir, além do Habite-se, a regularidade do INSS da obra (CNO, SERO e CND). Orientamos e, se você quiser, cuidamos também dessa etapa e da averbação, para o imóvel ficar 100% regular.",
+        ],
+      },
+      {
+        heading: "Atendimento em Goiânia e região",
+        paragraphs: [
+          "Atendemos Goiânia e cidades da região metropolitana, como Aparecida de Goiânia, Trindade e Senador Canedo. A análise inicial pode ser feita pelo WhatsApp, com fotos e documentos do imóvel.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Quanto tempo demora para sair o Habite-se?",
+        answer:
+          "Depende da situação da obra e da fila da Prefeitura. Quando a obra está de acordo com o projeto aprovado, o processo é mais rápido; se houver diferenças a regularizar ou exigências da Prefeitura, o prazo aumenta. Informamos a previsão depois de analisar o seu caso.",
+      },
+      {
+        question: "Meu imóvel foi construído há muitos anos e nunca teve Habite-se. Ainda dá?",
+        answer:
+          "Na maioria dos casos, sim. Avaliamos o que foi construído e o que existe de documentação na Prefeitura e indicamos o caminho: emissão direta do Habite-se ou regularização antes dele.",
+      },
+      {
+        question: "Preciso de Habite-se para vender ou financiar o imóvel?",
+        answer:
+          "Para financiamento bancário, normalmente sim: o banco exige a construção averbada na matrícula, e a averbação depende do Habite-se. Na venda à vista, a falta do documento costuma desvalorizar o imóvel e afastar compradores.",
+      },
+      {
+        question: "Habite-se e Carta de Ocupação são a mesma coisa?",
+        answer:
+          "Cumprem a mesma função. O Habite-se é usado para imóveis residenciais; para imóveis comerciais, industriais e de serviços, o documento equivalente é a Carta de Ocupação, que também fazemos.",
+      },
+      {
+        question: "A ART está incluída no valor do serviço?",
+        answer:
+          "Não. A taxa da ART é recolhida no CREA e fica por conta do cliente, assim como as taxas da Prefeitura e do Cartório. Tudo isso é detalhado na proposta, antes da contratação.",
+      },
+    ],
+    relatedSlugs: ["regularizacao-de-imoveis-goiania", "alvara-de-construcao-e-habite-se-goiania", "averbacao-de-imovel-goiania", "inss-de-obra-goiania", "carta-de-ocupacao-goiania"],
+    whatsappMessage: "Olá! Minha obra está pronta e preciso do Habite-se. Podem me ajudar?",
   },
   {
     slug: "vistoria-tecnica-de-imovel-goiania",

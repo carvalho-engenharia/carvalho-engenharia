@@ -48,6 +48,7 @@ const categories = [
     description: "Colocar o imóvel em dia junto à Prefeitura, do alvará à averbação final.",
     slugs: [
       "regularizacao-de-imoveis-goiania",
+      "habite-se-goiania",
       "alvara-de-construcao-e-habite-se-goiania",
       "desmembramento-remembramento-goiania",
       "averbacao-de-imovel-goiania",
