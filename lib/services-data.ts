@@ -916,10 +916,11 @@ export const services: ServiceData[] = [
   {
     slug: "habite-se-goiania",
     icon: "alvara",
+    priceFrom: "R$ 2.000",
     badge: "Habite-se",
     metaTitle: "Habite-se em Goiânia | Obra Pronta sem Habite-se",
     metaDescription:
-      "Obra pronta sem Habite-se em Goiânia? Engenheiro civil com CREA cuida do laudo, da ART e do processo na Prefeitura até a emissão e a averbação.",
+      "Obra pronta sem Habite-se em Goiânia? Engenheiro civil com CREA cuida do laudo, da ART e do processo na Prefeitura. A partir de R$ 2.000, boleto em até 6x.",
     h1: "Habite-se em Goiânia",
     subtitle:
       "Obra pronta e ainda sem Habite-se? Cuidamos de tudo: vistoria técnica, laudo, ART e processo na Prefeitura até a emissão do documento, com engenheiro civil com CREA.",
