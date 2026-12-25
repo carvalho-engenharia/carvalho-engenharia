@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import { ServiceTemplate } from "@/components/service-template"
 import { getServiceBySlug, buildServiceSchema } from "@/lib/services-data"
 
-const SLUG = "cercon-corpo-de-bombeiros-goiania"
+const SLUG = "numeracao-predial-goiania"
 
 export function generateMetadata(): Metadata {
   const data = getServiceBySlug(SLUG)
@@ -12,8 +12,6 @@ export function generateMetadata(): Metadata {
   return {
     title: data.metaTitle,
     description: data.metaDescription,
-    // Serviço não oferecido: página fora do índice do Google (continua acessível por link direto).
-    robots: { index: false, follow: true },
     alternates: {
       canonical: `https://www.carvalho-engenharia.com/${SLUG}`,
     },

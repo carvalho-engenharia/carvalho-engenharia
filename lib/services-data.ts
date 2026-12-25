@@ -216,10 +216,10 @@ export const services: ServiceData[] = [
     slug: "averbacao-de-imovel-goiania",
     icon: "averbacao",
     badge: "Averbação de Imóvel",
-    metaTitle: "Averbação de Imóvel em Goiânia",
+    metaTitle: "Averbação de Construção e de Imóvel em Goiânia",
     metaDescription:
-      "Averbação de construção na matrícula do imóvel em Goiânia. Diferença entre alvará, Habite-se e averbação, e como liberar financiamento e venda.",
-    h1: "Averbação de Imóvel em Goiânia",
+      "Averbação de construção em Goiânia: averbamos a construção na matrícula do imóvel, do Habite-se ao Cartório, para liberar venda e financiamento.",
+    h1: "Averbação de Construção e de Imóvel em Goiânia",
     subtitle:
       "Fazemos a averbação da construção na matrícula por você, do levantamento ao registro no Cartório, para liberar venda e financiamento.",
     intro: [
@@ -262,6 +262,11 @@ export const services: ServiceData[] = [
       },
     ],
     faqs: [
+      {
+        question: "Como averbar uma construção em Goiânia?",
+        answer:
+          "Com a obra concluída e o Habite-se emitido, reunimos a certidão da Prefeitura, a CND do INSS da obra e a matrícula atualizada e protocolamos o pedido no Cartório de Registro de Imóveis. Se faltar o Habite-se ou a regularidade do INSS, cuidamos dessas etapas antes.",
+      },
       {
         question: "Toda construção precisa ser averbada?",
         answer:
@@ -779,14 +784,14 @@ export const services: ServiceData[] = [
     priceFrom: "R$ 600",
     icon: "desmembramento",
     badge: "Desmembramento e Remembramento",
-    metaTitle: "Desmembramento e Remembramento Goiânia",
+    metaTitle: "Desmembramento, Remembramento e Unificação de Lotes em Goiânia",
     metaDescription:
-      "Desmembramento e remembramento de lotes em Goiânia, a partir de R$ 600: aprovação na Prefeitura e registro em cartório por engenheiro civil.",
+      "Desmembramento de imóvel, remembramento e unificação de lotes em Goiânia, a partir de R$ 600: aprovação na Prefeitura e registro em cartório.",
     h1: "Desmembramento e Remembramento em Goiânia",
     subtitle:
       "Quer dividir um terreno grande em lotes menores, ou unificar dois lotes vizinhos? Cuidamos do projeto, da aprovação na Prefeitura e do registro em cartório.",
     intro: [
-      "Desmembramento (ou desdobro) é o processo de dividir um único lote em dois ou mais lotes independentes, cada um com sua própria matrícula. Remembramento é o processo inverso: a unificação de dois ou mais lotes vizinhos em um único lote, com uma matrícula unificada.",
+      "Desmembramento (ou desdobro) é o processo de dividir um único lote em dois ou mais lotes independentes, cada um com sua própria matrícula. Remembramento é o processo inverso: a unificação de lotes vizinhos em um único lote, com uma matrícula unificada. Os dois servem tanto para terrenos vazios quanto para o desmembramento de imóvel já construído, como uma casa e um barracão no mesmo lote.",
     ],
     documents: [
       "Certidão de registro do(s) lote(s) atualizada",
@@ -822,6 +827,16 @@ export const services: ServiceData[] = [
           "Não — a legislação municipal define área mínima e testada mínima para cada lote resultante, então o número de divisões possíveis depende do tamanho do terreno original.",
       },
       {
+        question: "Unificação de lotes e remembramento são a mesma coisa?",
+        answer:
+          "Sim. Unificação de lotes é o nome popular do remembramento: juntar dois ou mais lotes vizinhos em um só, com uma única matrícula.",
+      },
+      {
+        question: "Dá para fazer o desmembramento de um imóvel que já tem construção?",
+        answer:
+          "Na maioria dos casos, sim, desde que cada parte resultante atenda à área e à testada mínimas e que as construções fiquem regulares. Normalmente regularizamos a construção junto com o desmembramento.",
+      },
+      {
         question: "Remembramento serve para juntar lotes de proprietários diferentes?",
         answer:
           "Normalmente não diretamente — antes é necessário que os lotes pertençam ao mesmo proprietário, para depois seguir com o remembramento.",
@@ -833,13 +848,13 @@ export const services: ServiceData[] = [
   {
     slug: "alvara-de-construcao-e-habite-se-goiania",
     icon: "alvara",
-    badge: "Alvará de Construção e Habite-se",
-    metaTitle: "Alvará e Habite-se em Goiânia",
+    badge: "Alvará de Construção",
+    metaTitle: "Alvará de Construção em Goiânia",
     metaDescription:
-      "Aprovação de projeto, alvará de construção e habite-se em Goiânia junto à SEPLANH. Passo a passo, documentos exigidos e regularização de obras sem alvará.",
-    h1: "Alvará de Construção e Habite-se em Goiânia",
+      "Alvará de construção em Goiânia: projeto, aprovação na SEPLANH e liberação da obra por engenheiro civil com CREA. Passo a passo e documentos exigidos.",
+    h1: "Alvará de Construção em Goiânia",
     subtitle:
-      "Tiramos o alvará de construção e o Habite-se por você: projeto, aprovação na Prefeitura e vistoria, com engenheiro civil com CREA.",
+      "Tiramos o alvará de construção por você: projeto, aprovação na Prefeitura e acompanhamento até a liberação da obra, com engenheiro civil com CREA. Obra já pronta e sem Habite-se? Veja nossa página de Habite-se.",
     intro: [
       "Nenhuma obra pode começar sem alvará, nem ser ocupada sem Habite-se. Cuidamos da aprovação de projeto, do alvará e do Habite-se junto à SEPLANH — e também da regularização de obras já executadas sem licença.",
       "O alvará de construção é a licença emitida pela Prefeitura que autoriza a execução de uma obra, avaliando se o projeto está em conformidade com o Plano Diretor, a Lei de Uso e Ocupação do Solo e o Código de Obras de Goiânia. O Habite-se — o Auto de Conclusão de Obra — é o documento que atesta, depois de vistoria, que a edificação foi construída conforme o aprovado e está apta para uso. Sem os dois, a construção é considerada irregular desde o início.",
@@ -1003,6 +1018,71 @@ export const services: ServiceData[] = [
     ],
     relatedSlugs: ["regularizacao-de-imoveis-goiania", "alvara-de-construcao-e-habite-se-goiania", "averbacao-de-imovel-goiania", "inss-de-obra-goiania", "carta-de-ocupacao-goiania"],
     whatsappMessage: "Olá! Minha obra está pronta e preciso do Habite-se. Podem me ajudar?",
+  },
+  {
+    slug: "numeracao-predial-goiania",
+    icon: "despachante",
+    badge: "Numeração Predial",
+    metaTitle: "Numeração Predial em Goiânia | Certidão de Numeração",
+    metaDescription:
+      "Numeração predial e certidão de numeração em Goiânia para casas, lojas e salas. Pedido na Prefeitura e acompanhamento até a emissão, por engenheiro civil.",
+    h1: "Numeração Predial em Goiânia",
+    subtitle:
+      "Imóvel sem número oficial, com número errado ou dividido em mais de uma unidade? Cuidamos do pedido de numeração predial na Prefeitura e da certidão de numeração.",
+    intro: [
+      "A numeração predial é o número oficial que a Prefeitura dá a cada imóvel ou unidade. Ela aparece no cadastro do IPTU e é pedida pela concessionária de energia para ligar um novo padrão, pelos Correios, por bancos e por cartórios.",
+      "É comum precisar de numeração quando se constrói uma casa nova, divide um lote, separa uma loja ou sala comercial da casa principal ou descobre que o número usado na rua não é o oficial. Analisamos o caso, reunimos os documentos e acompanhamos o pedido até a certidão sair.",
+    ],
+    steps: [
+      "Análise do imóvel e da situação no cadastro da Prefeitura",
+      "Levantamento das unidades que precisam de número próprio",
+      "Reunião dos documentos do imóvel e do proprietário",
+      "Protocolo do pedido de numeração na Prefeitura",
+      "Acompanhamento das exigências até a emissão da certidão de numeração",
+    ],
+    documents: [
+      "RG e CPF do proprietário (ou CNPJ e contrato social, se for empresa)",
+      "Matrícula ou escritura do imóvel",
+      "IPTU do imóvel",
+      "Planta ou croqui com a localização das unidades, quando houver mais de uma",
+    ],
+    sections: [
+      {
+        heading: "Quando você precisa de numeração predial",
+        bullets: [
+          "Construção nova que ainda não tem número oficial",
+          "Lote desmembrado, em que cada parte precisa do seu número",
+          "Loja, sala ou kitnet que precisa de número próprio, separado da casa principal",
+          "Ligação de energia em unidade nova, quando a concessionária pede o número",
+          "Número usado na fachada diferente do número cadastrado na Prefeitura",
+        ],
+      },
+      {
+        heading: "Numeração junto com a regularização",
+        paragraphs: [
+          "Quando o imóvel também precisa de regularização, desmembramento ou Habite-se, fazemos a numeração no mesmo atendimento, para que todos os documentos saiam com o número certo.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Quanto custa a numeração predial?",
+        answer:
+          "O valor depende do número de unidades e da situação do imóvel na Prefeitura. Passamos o orçamento depois de analisar os documentos pelo WhatsApp. As taxas da Prefeitura ficam por conta do cliente.",
+      },
+      {
+        question: "Uma loja no mesmo terreno da casa pode ter número próprio?",
+        answer:
+          "Na maioria dos casos, sim. Cada unidade independente pode receber número ou complemento próprio, o que facilita a ligação de energia e o alvará de funcionamento da loja.",
+      },
+      {
+        question: "A certidão de numeração serve para o cartório?",
+        answer:
+          "Sim. A certidão de numeração é aceita para atualizar o endereço na matrícula e costuma ser pedida em averbações, desmembramentos e escrituras.",
+      },
+    ],
+    relatedSlugs: ["desmembramento-remembramento-goiania", "regularizacao-de-imoveis-goiania", "habite-se-goiania", "averbacao-de-imovel-goiania"],
+    whatsappMessage: "Olá! Preciso de numeração predial para um imóvel em Goiânia.",
   },
   {
     slug: "vistoria-tecnica-de-imovel-goiania",
@@ -1195,9 +1275,9 @@ export const services: ServiceData[] = [
     slug: "alvara-de-funcionamento-goiania",
     icon: "alvara",
     badge: "Alvará de Funcionamento",
-    metaTitle: "Alvará de Funcionamento em Goiânia",
+    metaTitle: "Alvará de Funcionamento Travado em Goiânia? Resolvemos o Imóvel",
     metaDescription:
-      "Alvará de funcionamento em Goiânia para comércios, escritórios e clínicas. Análise do uso do solo, regularização do imóvel e acompanhamento até a liberação.",
+      "Alvará de funcionamento travado por causa do imóvel em Goiânia? Engenheiro com CREA resolve uso do solo, Habite-se e regularização até a liberação.",
     h1: "Alvará de Funcionamento em Goiânia",
     subtitle:
       "Abrir ou mudar uma empresa de endereço exige que o imóvel e a atividade estejam de acordo com as regras da Prefeitura. Verificamos se o local permite a atividade, resolvemos as pendências do imóvel e acompanhamos o processo até a liberação do alvará.",
@@ -1218,7 +1298,7 @@ export const services: ServiceData[] = [
       "IPTU do imóvel e contrato de locação ou escritura",
       "Certidão de Uso do Solo do endereço",
       "Habite-se ou Carta de Ocupação do imóvel, quando exigido",
-      "Licenças complementares conforme a atividade (sanitária, Corpo de Bombeiros, ambiental)",
+      "Licenças complementares conforme a atividade (sanitária, ambiental e outras)",
     ],
     sections: [
       {
@@ -1241,7 +1321,7 @@ export const services: ServiceData[] = [
         heading: "Licenças que podem ser exigidas junto",
         bullets: [
           "Alvará sanitário, para atividades ligadas à saúde, alimentação e estética",
-          "Certificado do Corpo de Bombeiros (CERCON)",
+          "Certificado do Corpo de Bombeiros (CERCON), feito por empresa de prevenção contra incêndio. Esse serviço não fazemos, mas indicamos o que costuma ser exigido",
           "Licença ambiental, para atividades com potencial poluidor",
         ],
       },
@@ -1910,65 +1990,6 @@ export const services: ServiceData[] = [
     ],
     relatedSlugs: ["desmembramento-remembramento-goiania", "levantamento-arquitetonico-goiania", "averbacao-de-imovel-goiania"],
     whatsappMessage: "Olá! Preciso de retificação de área de um imóvel em Goiânia.",
-  },
-  {
-    slug: "cercon-corpo-de-bombeiros-goiania",
-    icon: "alvara",
-    badge: "Regularização no Corpo de Bombeiros",
-    metaTitle: "CERCON e Regularização no Corpo de Bombeiros em Goiânia",
-    metaDescription:
-      "CERCON em Goiânia: projeto de prevenção contra incêndio, adequações e certificado de conformidade junto ao Corpo de Bombeiros Militar de Goiás.",
-    h1: "Regularização no Corpo de Bombeiros (CERCON) em Goiânia",
-    subtitle:
-      "Comércios, prédios, galpões e locais de reunião de público precisam do Certificado de Conformidade do Corpo de Bombeiros. Cuidamos do projeto de prevenção contra incêndio, das adequações e do acompanhamento até a emissão do CERCON.",
-    intro: [
-      "O CERCON (Certificado de Conformidade) é emitido pelo Corpo de Bombeiros Militar do Estado de Goiás e atesta que a edificação tem as medidas de segurança contra incêndio exigidas para o seu uso e porte. Ele é exigido para o funcionamento de muitas atividades e costuma ser pedido junto com o alvará de funcionamento e a Carta de Ocupação.",
-    ],
-    steps: [
-      "Enquadramento da edificação conforme uso, área e altura",
-      "Vistoria técnica do imóvel",
-      "Elaboração do projeto de prevenção e combate a incêndio, quando exigido",
-      "Orientação das adequações (extintores, sinalização, iluminação de emergência, saídas)",
-      "Protocolo e acompanhamento no Corpo de Bombeiros",
-      "Vistoria do Corpo de Bombeiros e emissão do CERCON",
-    ],
-    sections: [
-      {
-        heading: "Quem precisa do CERCON",
-        bullets: [
-          "Lojas, escritórios e salas comerciais",
-          "Galpões, indústrias e depósitos",
-          "Prédios residenciais e comerciais com áreas comuns",
-          "Escolas, clínicas, igrejas e locais de reunião de público",
-          "Restaurantes, bares e eventos",
-        ],
-      },
-      {
-        heading: "Projeto bem feito evita gasto à toa",
-        paragraphs: [
-          "As exigências variam bastante conforme o uso, a área e a altura do imóvel. Um enquadramento correto evita comprar equipamentos desnecessários ou, ao contrário, ser reprovado na vistoria por falta de algum item.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Todo estabelecimento precisa de CERCON?",
-        answer:
-          "A maioria das atividades comerciais e de serviços precisa. O tipo de processo e as exigências dependem do risco da atividade, da área e da altura da edificação.",
-      },
-      {
-        question: "O CERCON tem validade?",
-        answer:
-          "Sim, ele precisa ser renovado periodicamente e atualizado quando há mudança de uso, ampliação ou reforma.",
-      },
-      {
-        question: "Preciso de projeto para tirar o CERCON?",
-        answer:
-          "Depende do porte e do risco. Edificações menores e de baixo risco podem ter um processo simplificado; as maiores exigem projeto de prevenção contra incêndio assinado por profissional habilitado.",
-      },
-    ],
-    relatedSlugs: ["alvara-de-funcionamento-goiania", "carta-de-ocupacao-goiania", "alvara-sanitario-goiania"],
-    whatsappMessage: "Olá! Preciso de CERCON / regularização no Corpo de Bombeiros em Goiânia.",
   },
 ]
 

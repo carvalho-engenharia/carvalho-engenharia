@@ -56,6 +56,7 @@ const categories = [
       "alvara-de-reforma-goiania",
       "alvara-de-demolicao-goiania",
       "levantamento-arquitetonico-goiania",
+      "numeracao-predial-goiania",
     ],
   },
   {
