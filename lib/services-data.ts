@@ -54,6 +54,8 @@ export type ServiceData = {
   paymentFaq?: FAQItem
   // Mensagem do WhatsApp do cabeçalho e do rodapé desta página; sem ela, vale a mensagem padrão do site
   headerFooterWhatsappMessage?: string
+  // Cidades atendidas informadas ao Google; sem ela, valem Goiânia, Aparecida e Anápolis
+  areaServed?: string[]
 }
 
 // Pergunta sobre formas de pagamento, exibida no fim do FAQ de todas as páginas de serviço.
@@ -1032,6 +1034,92 @@ export const services: ServiceData[] = [
     ],
     relatedSlugs: ["regularizacao-de-imoveis-goiania", "alvara-de-construcao-e-habite-se-goiania", "averbacao-de-imovel-goiania", "inss-de-obra-goiania", "carta-de-ocupacao-goiania"],
     whatsappMessage: "Olá! Minha obra está pronta e preciso do Habite-se. Podem me ajudar?",
+  },
+  {
+    slug: "habite-se-brasilia",
+    icon: "alvara",
+    areaServed: ["Brasília"],
+    badge: "Habite-se em Brasília",
+    metaTitle: "Habite-se em Brasília e no DF | Regularização",
+    metaDescription:
+      "Carta de Habite-se, regularização, averbação e desmembramento em Brasília e no DF. Engenheiro civil com visto no CREA-DF cuida do levantamento ao cartório.",
+    h1: "Habite-se e Regularização de Imóveis em Brasília e no DF",
+    subtitle:
+      "Imóvel pronto sem carta de Habite-se? Fazemos o levantamento no local, o projeto, o laudo técnico e o processo na Central de Aprovação de Projetos (CAP), com engenheiro civil com visto no CREA-DF.",
+    intro: [
+      "No Distrito Federal, o documento que atesta que a obra foi concluída e pode ser ocupada é a carta de Habite-se. Quem emite é a Central de Aprovação de Projetos (CAP), da Secretaria de Desenvolvimento Urbano e Habitação (Seduh), depois da vistoria do DF Legal. Sem ela, a construção não é averbada na matrícula, e isso atrapalha a venda, o financiamento e o inventário.",
+      "Analisamos a documentação do imóvel, indicamos o caminho certo para o seu caso e cuidamos do processo até a carta de Habite-se e a averbação no cartório.",
+    ],
+    sections: [
+      {
+        heading: "O que fazemos em Brasília e no DF",
+        bullets: [
+          "Carta de Habite-se de obra concluída com alvará e projeto",
+          "Carta de Habite-se de regularização, para construções já prontas",
+          "Regularização de casa ampliada ou construída diferente do projeto",
+          "Averbação da construção na matrícula do imóvel",
+          "Desmembramento de terreno, quando as normas do lote permitem",
+        ],
+      },
+      {
+        heading: "Construiu antes de o lote ter registro em cartório?",
+        paragraphs: [
+          "Em muitas regiões do DF, a casa ficou pronta antes de o lote ter matrícula. Para esses casos existe a carta de Habite-se de regularização, prevista no artigo 153 do Código de Obras e Edificações do DF (Lei nº 6.138/2018), com redação atualizada pela Lei nº 7.899/2026.",
+          "O pedido exige documentos como o título de propriedade, o projeto da construção como ela está hoje e um laudo de segurança e estabilidade, com responsabilidade técnica. Se o lote ainda não foi regularizado, avisamos antes de você gastar com o processo.",
+        ],
+      },
+      {
+        heading: "Atendimento presencial no DF",
+        paragraphs: [
+          "Nosso escritório fica em Goiânia, e o levantamento é feito pessoalmente no seu imóvel, em Brasília ou nas demais regiões do Distrito Federal, com data marcada. A análise inicial é pelo WhatsApp, com fotos e documentos, e o processo na CAP é digital.",
+        ],
+      },
+    ],
+    steps: [
+      "Análise inicial pelo WhatsApp: matrícula, fotos e documentos do imóvel",
+      "Proposta por escrito, com o serviço, o valor e as taxas separadas",
+      "Levantamento no local, com medição do que foi construído",
+      "Projeto, laudo técnico e ART do engenheiro responsável",
+      "Protocolo na CAP e acompanhamento da vistoria do DF Legal até a carta de Habite-se",
+      "Averbação da construção no cartório de registro de imóveis, se contratada",
+    ],
+    documents: [
+      "RG e CPF do proprietário (ou CNPJ e contrato social, se for empresa)",
+      "Matrícula atualizada ou outro título de propriedade do lote",
+      "IPTU do imóvel",
+      "Alvará de construção e projeto aprovado, se houver",
+      "Fotos da construção (ajudam na análise inicial pelo WhatsApp)",
+    ],
+    faqs: [
+      {
+        question: "Quem emite o Habite-se em Brasília?",
+        answer:
+          "A Central de Aprovação de Projetos (CAP), ligada à Seduh. O DF Legal faz a vistoria e, se não houver exigências, a CAP emite a carta de Habite-se.",
+      },
+      {
+        question: "Minha casa está pronta e nunca teve alvará. Dá para regularizar?",
+        answer:
+          "Depende da situação do lote e do que foi construído. Se o lote já tem registro em cartório e a construção atende às regras do Código de Obras, há caminho para a regularização. Analisamos a matrícula e as fotos antes de propor o serviço.",
+      },
+      {
+        question: "Quanto tempo demora?",
+        answer:
+          "Varia conforme a documentação, as exigências e a fila dos órgãos. Informamos a previsão de cada etapa na proposta, depois de analisar o seu caso.",
+      },
+      {
+        question: "Vocês atendem Vicente Pires, Jardim Botânico, Taguatinga e outras regiões?",
+        answer:
+          "Sim, atendemos em todo o Distrito Federal, com visita agendada. Em áreas em processo de regularização, primeiro verificamos se o lote já tem registro em cartório.",
+      },
+      {
+        question: "A ART e as taxas estão incluídas no valor?",
+        answer:
+          "Não. A ART e as taxas dos órgãos e do cartório ficam por conta do cliente e aparecem separadas na proposta, antes da contratação.",
+      },
+    ],
+    relatedSlugs: [],
+    whatsappMessage: "Olá! Meu imóvel fica em Brasília/DF e preciso de Habite-se ou regularização. Podem me ajudar?",
+    headerFooterWhatsappMessage: "Olá! Meu imóvel fica em Brasília/DF e preciso de ajuda para regularizar. Podem me atender?",
   },
   {
     slug: "numeracao-predial-goiania",
@@ -2029,11 +2117,10 @@ export function buildServiceSchema(data: ServiceData) {
       telephone: "+55-62-99806-2169",
       url: BASE_URL,
     },
-    areaServed: [
-      { "@type": "City", name: "Goiânia" },
-      { "@type": "City", name: "Aparecida de Goiânia" },
-      { "@type": "City", name: "Anápolis" },
-    ],
+    areaServed: (data.areaServed ?? ["Goiânia", "Aparecida de Goiânia", "Anápolis"]).map((name) => ({
+      "@type": "City",
+      name,
+    })),
   }
 
   const faqSchema = {
