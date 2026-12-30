@@ -640,7 +640,7 @@ export default function GoogleReviews() {
   const visibleCount = 3;
   const total = reviews.length;
   // Total de avaliações no Perfil da Empresa no Google (atualizar manualmente)
-  const googleTotal = 71;
+  const googleTotal = 78;
 
   const next = useCallback(() => {
     setCurrent((c) => (c + 1) % total);

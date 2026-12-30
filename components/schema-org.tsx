@@ -31,7 +31,7 @@ export function SchemaOrg() {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "5",
-      reviewCount: "71",
+      reviewCount: "78",
       bestRating: "5",
     },
     hasOfferCatalog: {

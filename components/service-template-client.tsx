@@ -56,7 +56,7 @@ function waLink(message: string) {
 // Prova social exibida no topo de todas as páginas de serviço.
 // Ao atualizar, ajuste também components/google-reviews.tsx e components/schema-org.tsx.
 const GOOGLE_RATING = "5,0"
-const GOOGLE_REVIEW_COUNT = 71
+const GOOGLE_REVIEW_COUNT = 78
 const GOOGLE_REVIEWS_URL = "https://maps.google.com/maps?cid=15465752454159730866"
 
 export type RelatedPost = { slug: string; title: string; readTime: string }
