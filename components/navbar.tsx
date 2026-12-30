@@ -84,9 +84,11 @@ export function Navbar({ whatsappMessage }: { whatsappMessage?: string } = {}) {
             <a href="/" className="flex items-center hover:opacity-90 transition-opacity">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/logo_carv.png"
+                src="/logo-carvalho-engenharia.webp"
                 alt="Carvalho Engenharia"
-                style={{ width: "280px", height: "auto" }}
+                width={2172}
+                height={724}
+                className="-ml-4 h-16 w-auto max-w-none lg:h-[72px]"
               />
             </a>
 
