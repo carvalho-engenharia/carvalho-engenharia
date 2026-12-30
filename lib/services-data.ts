@@ -46,6 +46,10 @@ export type ServiceData = {
   whatsappMessage: string
   // Preço inicial exibido no topo da página (opcional; só onde o valor é divulgado)
   priceFrom?: string
+  // Frase de preço entre o texto de abertura e os botões (opcional)
+  heroPriceLine?: string
+  // Bloco de preço com botão de WhatsApp, logo abaixo da abertura (opcional)
+  priceBlock?: { title: string; paragraphs: string[]; note: string; buttonLabel: string }
   // Pergunta de pagamento própria da página; sem ela, vale a paymentFaq padrão
   paymentFaq?: FAQItem
   // Mensagem do WhatsApp do cabeçalho e do rodapé desta página; sem ela, vale a mensagem padrão do site
@@ -285,6 +289,16 @@ export const services: ServiceData[] = [
     ],
     relatedSlugs: ["regularizacao-de-imoveis-goiania", "inss-de-obra-goiania", "despachante-imobiliario-goiania", "analise-documental-compra-de-imovel-goiania", "retificacao-de-area-goiania", "instituicao-de-condominio-goiania"],
     whatsappMessage: "Olá! Preciso averbar a construção do meu imóvel em Goiânia.",
+    heroPriceLine: "Já tem Habite-se? Averbação a partir de R$\u00a01.000.",
+    priceBlock: {
+      title: "Averbação a partir de R$\u00a01.000",
+      paragraphs: [
+        "Já tem o Habite-se? Cuidamos da averbação da construção na matrícula, a partir de R$\u00a01.000. Conforme o tamanho do imóvel, esse valor já inclui o serviço de CNO, SERO e CND da obra.",
+        "Ainda não tem? Primeiro regularizamos o imóvel na Prefeitura e depois fazemos a averbação. O orçamento é feito conforme o imóvel.",
+      ],
+      note: "Valor dos honorários. O INSS da obra (se houver), a ART (quando exigida), as taxas e as custas do cartório são pagos à parte pelo cliente.",
+      buttonLabel: "Enviar matrícula ou IPTU no WhatsApp",
+    },
   },
   {
     slug: "inss-de-obra-goiania",

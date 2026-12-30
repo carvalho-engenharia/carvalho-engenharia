@@ -123,6 +123,10 @@ export function ServiceTemplateClient({
             </p>
           )}
 
+          {data.heroPriceLine && (
+            <p className="mb-5 text-base md:text-lg font-semibold text-[#1d283a]">{data.heroPriceLine}</p>
+          )}
+
           <div className="flex flex-col sm:flex-row gap-4">
             <Button
               asChild
@@ -172,6 +176,30 @@ export function ServiceTemplateClient({
           </div>
         </div>
       </section>
+
+      {/* Bloco de preço (só nas páginas com priceBlock) */}
+      {data.priceBlock && (
+        <section className="px-4 sm:px-6 lg:px-8 pb-10">
+          <div className="max-w-3xl mx-auto rounded-2xl border border-[#066bef]/25 bg-white p-6 sm:p-8">
+            <h2 className="text-2xl font-bold text-[#1d283a] mb-4">{data.priceBlock.title}</h2>
+            {data.priceBlock.paragraphs.map((p, i) => (
+              <p key={i} className="text-[#3d4c5f] leading-relaxed mb-3">
+                {p}
+              </p>
+            ))}
+            <p className="text-sm text-[#5a687c] leading-relaxed mb-6">{data.priceBlock.note}</p>
+            <a
+              href={waLink(data.whatsappMessage)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex sm:inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-4 rounded-xl bg-[#066bef] text-white text-center font-bold text-sm hover:bg-[#0559c7] transition-all duration-300 shadow-[0_8px_24px_rgba(6,107,239,0.25)] hover:shadow-[0_10px_30px_rgba(6,107,239,0.35)]"
+            >
+              <MessageCircle className="w-4 h-4 shrink-0" />
+              {data.priceBlock.buttonLabel}
+            </a>
+          </div>
+        </section>
+      )}
 
       {/* Intro */}
       <section className="px-4 sm:px-6 lg:px-8 pb-4">
