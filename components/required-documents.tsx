@@ -102,7 +102,7 @@ export function RequiredDocuments() {
   return (
     <section
       id="documentos"
-      className="py-24 sm:py-32 bg-[#f9fafb] relative overflow-hidden border-t border-[#e0e5eb]"
+      className="py-10 sm:py-20 bg-[#f9fafb] relative overflow-hidden border-t border-[#e0e5eb]"
     >
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div className="w-[600px] h-[400px] rounded-full bg-[#066bef]/4 blur-[140px]" />
@@ -125,6 +125,15 @@ export function RequiredDocuments() {
             Reunimos os documentos exigidos pela Prefeitura de Goiânia para os processos mais comuns.
             Nós cuidamos de levantar, organizar e protocolar tudo por você.
           </p>
+          <a
+            href="https://api.whatsapp.com/send?phone=5562998062169&text=Ol%C3%A1%2C%20quero%20ajuda%20para%20levantar%20a%20documenta%C3%A7%C3%A3o%20necess%C3%A1ria%20para%20o%20meu%20processo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-[#066bef] text-white font-bold text-sm hover:bg-[#0559c7] transition-all duration-300 shadow-[0_8px_24px_rgba(6,107,239,0.25)]"
+          >
+            <MessageCircle className="w-4 h-4" />
+            Falar com um especialista
+          </a>
         </div>
 
         <div className="flex flex-col gap-4">
