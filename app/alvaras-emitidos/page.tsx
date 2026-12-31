@@ -48,14 +48,14 @@ const alvaraTypes = [
 export const metadata: Metadata = {
   title: "Alvarás e Certidões Emitidos",
   description:
-    "Exemplos de alvarás de construção, regularização e certidões emitidos pela Carvalho Engenharia junto à Prefeitura de Goiânia.",
+    "Alvará de construção, regularização, funcionamento, reforma e demolição em Goiânia: para que serve cada um e como a Carvalho Engenharia conduz o processo.",
   alternates: {
     canonical: "https://www.carvalho-engenharia.com/alvaras-emitidos",
   },
   openGraph: {
     title: "Alvarás e Certidões Emitidos | Carvalho Engenharia",
     description:
-      "Exemplos de alvarás de construção, regularização e certidões emitidos pela Carvalho Engenharia junto à Prefeitura de Goiânia.",
+      "Alvará de construção, regularização, funcionamento, reforma e demolição em Goiânia: para que serve cada um e como a Carvalho Engenharia conduz o processo.",
     type: "website",
     url: "https://www.carvalho-engenharia.com/alvaras-emitidos",
   },
