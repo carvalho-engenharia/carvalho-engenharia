@@ -339,7 +339,7 @@ export const veSteps: { title: string; text: string }[] = [
   },
   {
     title: "Cobrança dos reparos",
-    text: "Você envia o laudo à construtora e pede os reparos. Se precisar, fazemos uma nova vistoria para conferir se tudo foi corrigido.",
+    text: "Você envia o laudo à construtora e pede os reparos. Se precisar, fazemos uma nova vistoria, contratada à parte, para conferir se tudo foi corrigido.",
   },
 ]
 
