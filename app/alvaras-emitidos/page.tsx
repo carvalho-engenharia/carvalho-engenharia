@@ -58,6 +58,7 @@ export const metadata: Metadata = {
       "Alvará de construção, regularização, funcionamento, reforma e demolição em Goiânia: para que serve cada um e como a Carvalho Engenharia conduz o processo.",
     type: "website",
     url: "https://www.carvalho-engenharia.com/alvaras-emitidos",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Carvalho Engenharia" }],
   },
 }
 

@@ -242,7 +242,7 @@ export const equipments: Equipment[] = [
     imageAlt: "Engenheiro preenchendo o checklist da vistoria na prancheta",
     function: "Garante que nenhum item do apartamento fique sem ser verificado.",
     howWeUse:
-      "Seguimos um checklist por ambiente. Tudo vira um laudo com fotos, descrição de cada problema e ART do engenheiro responsável.",
+      "Seguimos um checklist por ambiente. Tudo vira um laudo com fotos, descrição de cada problema e ART do engenheiro responsável. A taxa da ART é paga à parte.",
     finds: ["Documento formal para cobrar os reparos da construtora"],
   },
 ]
@@ -335,7 +335,7 @@ export const veSteps: { title: string; text: string }[] = [
   },
   {
     title: "Laudo com ART",
-    text: "Entregamos o laudo técnico com fotos, descrição de cada não conformidade e ART do engenheiro responsável.",
+    text: "Entregamos o laudo técnico com fotos, descrição de cada não conformidade e ART do engenheiro responsável. A taxa da ART é paga à parte.",
   },
   {
     title: "Cobrança dos reparos",
@@ -368,6 +368,11 @@ export const veFaqs: { question: string; answer: string }[] = [
     question: "E se a construtora já fez a vistoria dela?",
     answer:
       "A vistoria da construtora é feita por quem construiu. A vistoria independente é feita por um engenheiro que trabalha para você, com equipamentos e checklist próprios.",
+  },
+  {
+    question: "A ART está incluída no valor?",
+    answer:
+      "Não. A taxa da ART é recolhida no CREA e fica por conta do cliente. Ela aparece separada na proposta, antes da contratação.",
   },
 ]
 

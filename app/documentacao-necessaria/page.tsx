@@ -18,6 +18,7 @@ export const metadata: Metadata = {
       "Veja os documentos exigidos pela Prefeitura de Goiânia para alvará de construção, regularização, habite-se, INSS de obra e averbação de construção.",
     type: "website",
     url: "https://www.carvalho-engenharia.com/documentacao-necessaria",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Carvalho Engenharia" }],
   },
 }
 

@@ -98,6 +98,12 @@ export function veMetadata(path: string, title: string, description: string) {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, type: "website" as const, url },
+    openGraph: {
+      title,
+      description,
+      type: "website" as const,
+      url,
+      images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Carvalho Engenharia" }],
+    },
   }
 }

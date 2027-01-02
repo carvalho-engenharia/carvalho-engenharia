@@ -18,6 +18,7 @@ export const metadata: Metadata = {
       "Conheça Caio Maracaípe, Engenheiro Civil (CREA 1017786453D-GO) à frente da Carvalho Engenharia, com mais de 10 anos regularizando imóveis e aprovando projetos em Goiânia.",
     type: "website",
     url: "https://www.carvalho-engenharia.com/sobre",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Carvalho Engenharia" }],
   },
 }
 

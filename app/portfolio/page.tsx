@@ -20,6 +20,7 @@ export const metadata: Metadata = {
       "Veja o portfólio da Carvalho Engenharia: projetos residenciais, comerciais e industriais, levantamentos em campo e projetos técnicos aprovados em Goiânia.",
     type: "website",
     url: "https://www.carvalho-engenharia.com/portfolio",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Carvalho Engenharia" }],
   },
 }
 

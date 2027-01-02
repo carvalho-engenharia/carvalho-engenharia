@@ -374,7 +374,7 @@ export const services: ServiceData[] = [
     badge: "Projeto Arquitetônico",
     metaTitle: "Projeto Arquitetônico em Goiânia",
     metaDescription:
-      "Projetos arquitetônicos residenciais e comerciais em Goiânia, prontos para aprovação na Prefeitura. Planta de situação, cortes, fachadas, quadro de áreas e ART inclusos.",
+      "Projetos arquitetônicos residenciais e comerciais em Goiânia, prontos para aprovação na Prefeitura. Planta de situação, cortes, fachadas e quadro de áreas, com engenheiro responsável.",
     h1: "Projeto Arquitetônico em Goiânia",
     subtitle:
       "Todo processo de construção começa com um projeto arquitetônico — a base do alvará, do projeto estrutural e do Habite-se. Desenvolvemos projetos funcionais e personalizados, dentro dos parâmetros do Plano Diretor de Goiânia.",
@@ -1322,15 +1322,15 @@ export const services: ServiceData[] = [
   },
   {
     slug: "vistoria-de-entrega-de-apartamento-goiania",
-    priceFrom: "R$ 500, com laudo e ART",
+    priceFrom: "R$ 500, com laudo técnico (taxa da ART à parte)",
     icon: "vistoria",
     badge: "Vistoria de Entrega de Apartamento",
     metaTitle: "Vistoria de Entrega de Apartamento",
     metaDescription:
-      "Vistoria de entrega de apartamento novo em Goiânia por engenheiro civil, com equipamentos de medição. Laudo com fotos e ART a partir de R$ 500.",
+      "Vistoria de entrega de apartamento novo em Goiânia por engenheiro civil, com equipamentos de medição. Laudo com fotos a partir de R$ 500, com a taxa da ART à parte.",
     h1: "Vistoria de Entrega de Apartamento em Goiânia",
     subtitle:
-      "Antes de assinar o recebimento das chaves, um engenheiro civil testa o seu apartamento com equipamentos de medição — tomadas, umidade, pisos, caimentos, prumo e esquadrias — e entrega um laudo com fotos e ART para você cobrar os reparos da construtora.",
+      "Antes de assinar o recebimento das chaves, um engenheiro civil testa o seu apartamento com equipamentos de medição — tomadas, umidade, pisos, caimentos, prumo e esquadrias — e entrega um laudo técnico com fotos para você cobrar os reparos da construtora.",
     intro: [
       "Muitos defeitos de um apartamento novo não aparecem numa olhada: piso oco, tomada sem aterramento, box com caimento invertido, vazamento dentro da parede. Eles só aparecem meses depois, quando a garantia já virou discussão. A vistoria de entrega encontra esses problemas no dia do recebimento, com medição, e registra tudo num laudo técnico.",
       "A vistoria é feita pessoalmente pelo engenheiro civil responsável, especialista em patologia das construções, com checklist por ambiente e equipamentos próprios. Você pode acompanhar e ver cada problema no momento em que ele é encontrado.",
@@ -1342,7 +1342,7 @@ export const services: ServiceData[] = [
           "Vistoria completa de todos os ambientes, com equipamentos de medição",
           "Marcação de cada problema no local",
           "Laudo técnico com fotos, localização e descrição de cada não conformidade",
-          "ART do engenheiro civil responsável (CREA 1017786453D-GO)",
+          "ART do engenheiro civil responsável (CREA 1017786453D-GO), com a taxa do CREA paga à parte",
           "Orientação sobre como pedir os reparos à construtora",
         ],
       },
@@ -1367,6 +1367,11 @@ export const services: ServiceData[] = [
         question: "E se a construtora já fez a vistoria dela?",
         answer:
           "A vistoria da construtora é feita por quem construiu. A vistoria independente é feita por um engenheiro que trabalha para você, com equipamentos e checklist próprios.",
+      },
+      {
+        question: "A ART está incluída no valor?",
+        answer:
+          "Não. A taxa da ART é recolhida no CREA e fica por conta do cliente. Ela aparece separada na proposta, antes da contratação.",
       },
     ],
     relatedSlugs: ["vistoria-tecnica-de-imovel-goiania", "laudo-de-rachaduras-e-infiltracoes-goiania", "laudo-de-reforma-nbr-16280-goiania"],

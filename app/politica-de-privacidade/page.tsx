@@ -16,8 +16,8 @@ const sections = [
     content: (
       <>
         <p>
-          Esta Política de Privacidade descreve como a <strong>Carvalho Engenharia</strong>, nome fantasia de Caio
-          Carvalho Maracaípe — MEI, CNPJ 36.075.475/0001-94, com sede na Av. Deputado Jamel Cecilio,
+          Esta Política de Privacidade descreve como a <strong>Carvalho Engenharia</strong>,
+          CNPJ 69.116.621/0001-31, com sede na Av. Deputado Jamel Cecilio,
           3310, Sala 301, Jardim Goiás, Goiânia/GO ("Carvalho Engenharia", "nós" ou "nosso"), coleta, utiliza,
           armazena e protege os dados pessoais fornecidos pelos visitantes e clientes do site
           carvalho-engenharia.com ("Usuário").
@@ -314,7 +314,7 @@ export default function PoliticaDePrivacidade() {
         {/* Rodapé da página */}
         <div className="mt-16 pt-8 border-t border-[#1a1a1a] text-center">
           <p className="text-xs text-[#555555]">
-            © {new Date().getFullYear()} Carvalho Engenharia — CNPJ 36.075.475/0001-94
+            © {new Date().getFullYear()} Carvalho Engenharia — CNPJ 69.116.621/0001-31
           </p>
           <Link
             href="/"

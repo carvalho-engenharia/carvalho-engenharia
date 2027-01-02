@@ -126,6 +126,7 @@ export const metadata: Metadata = {
       "Conheça os 28 serviços da Carvalho Engenharia em Goiânia: regularização de imóveis, despachante imobiliário, laudos e avaliações, projetos e ART.",
     type: "website",
     url: "https://www.carvalho-engenharia.com/servicos",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Carvalho Engenharia" }],
   },
 }
 
